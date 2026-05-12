@@ -3,8 +3,10 @@ node_modules/
 .DS_Store
 dist/
 build/
-
+.next
 vendor/
 .env
 .DS_Store
 composer.lock
+/.next/
+/.next/
