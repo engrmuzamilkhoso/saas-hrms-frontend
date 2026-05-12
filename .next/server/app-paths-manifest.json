@@ -1,0 +1,15 @@
+{
+  "/auth/register/page": "app/auth/register/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/page": "app/page.js",
+  "/auth/login/page": "app/auth/login/page.js",
+  "/platform/admin/page": "app/platform/admin/page.js",
+  "/platform/page": "app/platform/page.js",
+  "/platform/attendance/page": "app/platform/attendance/page.js",
+  "/platform/leave/page": "app/platform/leave/page.js",
+  "/employees/page": "app/employees/page.js",
+  "/platform/ai-billing/page": "app/platform/ai-billing/page.js",
+  "/platform/performance/page": "app/platform/performance/page.js",
+  "/platform/recruitment/page": "app/platform/recruitment/page.js",
+  "/platform/payroll/page": "app/platform/payroll/page.js"
+}
